@@ -10,6 +10,6 @@ The application itself was a risk calculator. The brief asked for a tool built a
 
 ## Where to look
 
-- [`full_report.md`](https://https://github.com/byte-of-grace/risk.e-buisness-calculator/blob/main/docs/full-report.md): the complete write up, including the pseudocode, the finished code, the desk check and the debugging breakdown
-- [`/corrected_scripts`](https://https://github.com/byte-of-grace/risk.e-buisness-calculator/tree/main/corrected_scripts): the three corrected scripts
-- [`/photos`](https://https://github.com/byte-of-grace/risk.e-buisness-calculator/tree/main/photos): before and after evidence for the debugging work
+- [`full_report.md`](https://https://github.com/byte-of-grace/risk.e-buisness-calculator/docs/full-report.md): the complete write up, including the pseudocode, the finished code, the desk check and the debugging breakdown
+- [`/corrected_scripts`](https://https://github.com/byte-of-grace/risk.e-buisness-calculator/corrected_scripts): the three corrected scripts
+- [`/photos`](https://https://github.com/byte-of-grace/risk.e-buisness-calculator/photos): before and after evidence for the debugging work
